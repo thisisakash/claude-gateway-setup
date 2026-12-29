@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://212.227.28.252:4000",
+    "ANTHROPIC_AUTH_TOKEN": "sk-Vsa5xeNi-30umpDj9euTDcuVpKtxQjrXURQe8Xu8Sq-lScmd",
+    "ANTHROPIC_MODEL": "claude-sonnet-5-6",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5"
+  }
+}
